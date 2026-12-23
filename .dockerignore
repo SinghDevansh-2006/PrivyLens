@@ -1,0 +1,11 @@
+.venv
+venv
+__pycache__
+raw_pages
+*.local.csv
+legacy_artifacts
+*.ipynb
+artifacts/*.local.csv
+artifacts/raw_reviews.csv
+artifacts/cleaned_reviews.csv
+artifacts/training_dataset.csv

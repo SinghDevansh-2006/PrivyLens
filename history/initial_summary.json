@@ -1,0 +1,854 @@
+{
+  "schema_version": 2,
+  "preprocessing": "wordnet-noun-v2",
+  "selected": "BoW / unigram+bigram / original / alpha=0.5",
+  "selection": "Highest validation macro F1; stable candidate order breaks exact ties; selected model remains fitted on train only.",
+  "raw_count": 18896,
+  "cleaned_count": 11270,
+  "dataset_count": 10000,
+  "train_count": 6000,
+  "validation_count": 2000,
+  "test_count": 2000,
+  "class_counts": {
+    "Positive": 6933,
+    "Negative": 3067
+  },
+  "split_class_counts": {
+    "train": {
+      "Positive": 4159,
+      "Negative": 1841
+    },
+    "validation": {
+      "Positive": 1387,
+      "Negative": 613
+    },
+    "test": {
+      "Positive": 1387,
+      "Negative": 613
+    }
+  },
+  "validation_results": [
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8775,
+      "validation_macro_f1": 0.8606757227446882
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8765,
+      "validation_macro_f1": 0.8594271056980114
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8735,
+      "validation_macro_f1": 0.8550820519121294
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.869,
+      "validation_macro_f1": 0.8438987653703114
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8655,
+      "validation_macro_f1": 0.8427304795054136
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 6000,
+      "validation_accuracy": 0.863,
+      "validation_macro_f1": 0.8412698412698413
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8685,
+      "validation_macro_f1": 0.8400900359979826
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "validation_accuracy": 0.851,
+      "validation_macro_f1": 0.8373184845507151
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8495,
+      "validation_macro_f1": 0.8356286616650817
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8455,
+      "validation_macro_f1": 0.8330086730107158
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.844,
+      "validation_macro_f1": 0.8308317762988813
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8385,
+      "validation_macro_f1": 0.8264500354756545
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8295,
+      "validation_macro_f1": 0.8141372849599727
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8205,
+      "validation_macro_f1": 0.8094802924875533
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.823,
+      "validation_macro_f1": 0.8085192697768763
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "validation_accuracy": 0.813,
+      "validation_macro_f1": 0.8001034758477965
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8095,
+      "validation_macro_f1": 0.7975974659840229
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.842,
+      "validation_macro_f1": 0.7959644874899112
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.8065,
+      "validation_macro_f1": 0.7956424312847675
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "validation_accuracy": 0.795,
+      "validation_macro_f1": 0.7853529007723108
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 6000,
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.7641305988656704
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7171619032197123
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.7885,
+      "validation_macro_f1": 0.6832161869788373
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 6000,
+      "validation_accuracy": 0.7365,
+      "validation_macro_f1": 0.5502704990674726
+    }
+  ],
+  "metrics": {
+    "BoW / unigram+bigram / original / alpha=0.5": {
+      "accuracy": 0.872,
+      "macro_f1": 0.8548199767711964,
+      "report": {
+        "Negative": {
+          "precision": 0.7553648068669528,
+          "recall": 0.8613376835236541,
+          "f1-score": 0.8048780487804879,
+          "support": 613.0
+        },
+        "Positive": {
+          "precision": 0.9346656418139893,
+          "recall": 0.8767123287671232,
+          "f1-score": 0.9047619047619048,
+          "support": 1387.0
+        },
+        "accuracy": 0.872,
+        "macro avg": {
+          "precision": 0.845015224340471,
+          "recall": 0.8690250061453887,
+          "f1-score": 0.8548199767711964,
+          "support": 2000.0
+        },
+        "weighted avg": {
+          "precision": 0.8797099359027227,
+          "recall": 0.872,
+          "f1-score": 0.8741475029036005,
+          "support": 2000.0
+        }
+      },
+      "confusion": [
+        [
+          528,
+          85
+        ],
+        [
+          171,
+          1216
+        ]
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "Extension": "adblock-plus",
+      "Negative": 656,
+      "Positive": 771,
+      "Total": 1427,
+      "Positive share (%)": 54.0
+    },
+    {
+      "Extension": "adguard-adblocker",
+      "Negative": 148,
+      "Positive": 621,
+      "Total": 769,
+      "Positive share (%)": 80.8
+    },
+    {
+      "Extension": "bitwarden-password-manager",
+      "Negative": 525,
+      "Positive": 1715,
+      "Total": 2240,
+      "Positive share (%)": 76.6
+    },
+    {
+      "Extension": "ghostery",
+      "Negative": 224,
+      "Positive": 895,
+      "Total": 1119,
+      "Positive share (%)": 80.0
+    },
+    {
+      "Extension": "lastpass-password-manager",
+      "Negative": 1668,
+      "Positive": 736,
+      "Total": 2404,
+      "Positive share (%)": 30.6
+    },
+    {
+      "Extension": "ublock-origin",
+      "Negative": 235,
+      "Positive": 3076,
+      "Total": 3311,
+      "Positive share (%)": 92.9
+    }
+  ],
+  "terms": {
+    "adblock-plus": [
+      [
+        "the",
+        982
+      ],
+      [
+        "to",
+        904
+      ],
+      [
+        "it",
+        857
+      ],
+      [
+        "i",
+        779
+      ],
+      [
+        "a",
+        595
+      ],
+      [
+        "not",
+        568
+      ],
+      [
+        "and",
+        564
+      ],
+      [
+        "ad",
+        471
+      ],
+      [
+        "is",
+        462
+      ],
+      [
+        "of",
+        372
+      ],
+      [
+        "this",
+        362
+      ],
+      [
+        "for",
+        355
+      ],
+      [
+        "on",
+        348
+      ],
+      [
+        "you",
+        321
+      ],
+      [
+        "that",
+        282
+      ]
+    ],
+    "adguard-adblocker": [
+      [
+        "it",
+        190
+      ],
+      [
+        "to",
+        154
+      ],
+      [
+        "the",
+        151
+      ],
+      [
+        "i",
+        147
+      ],
+      [
+        "and",
+        119
+      ],
+      [
+        "not",
+        115
+      ],
+      [
+        "a",
+        93
+      ],
+      [
+        "on",
+        78
+      ],
+      [
+        "ad",
+        64
+      ],
+      [
+        "of",
+        62
+      ],
+      [
+        "this",
+        61
+      ],
+      [
+        "is",
+        60
+      ],
+      [
+        "but",
+        56
+      ],
+      [
+        "you",
+        49
+      ],
+      [
+        "for",
+        48
+      ]
+    ],
+    "bitwarden-password-manager": [
+      [
+        "the",
+        1302
+      ],
+      [
+        "to",
+        917
+      ],
+      [
+        "it",
+        691
+      ],
+      [
+        "and",
+        607
+      ],
+      [
+        "i",
+        582
+      ],
+      [
+        "a",
+        568
+      ],
+      [
+        "is",
+        493
+      ],
+      [
+        "not",
+        491
+      ],
+      [
+        "on",
+        315
+      ],
+      [
+        "this",
+        307
+      ],
+      [
+        "of",
+        297
+      ],
+      [
+        "for",
+        291
+      ],
+      [
+        "in",
+        289
+      ],
+      [
+        "password",
+        268
+      ],
+      [
+        "that",
+        217
+      ]
+    ],
+    "ghostery": [
+      [
+        "it",
+        273
+      ],
+      [
+        "to",
+        252
+      ],
+      [
+        "the",
+        240
+      ],
+      [
+        "i",
+        210
+      ],
+      [
+        "not",
+        175
+      ],
+      [
+        "a",
+        169
+      ],
+      [
+        "and",
+        150
+      ],
+      [
+        "ad",
+        114
+      ],
+      [
+        "is",
+        113
+      ],
+      [
+        "of",
+        106
+      ],
+      [
+        "this",
+        103
+      ],
+      [
+        "ghostery",
+        103
+      ],
+      [
+        "for",
+        98
+      ],
+      [
+        "that",
+        95
+      ],
+      [
+        "on",
+        88
+      ]
+    ],
+    "lastpass-password-manager": [
+      [
+        "the",
+        2848
+      ],
+      [
+        "to",
+        2808
+      ],
+      [
+        "i",
+        2159
+      ],
+      [
+        "it",
+        1936
+      ],
+      [
+        "and",
+        1802
+      ],
+      [
+        "not",
+        1729
+      ],
+      [
+        "a",
+        1706
+      ],
+      [
+        "on",
+        1062
+      ],
+      [
+        "in",
+        1056
+      ],
+      [
+        "is",
+        1051
+      ],
+      [
+        "for",
+        1017
+      ],
+      [
+        "lastpass",
+        975
+      ],
+      [
+        "password",
+        950
+      ],
+      [
+        "this",
+        850
+      ],
+      [
+        "of",
+        837
+      ]
+    ],
+    "ublock-origin": [
+      [
+        "to",
+        407
+      ],
+      [
+        "the",
+        389
+      ],
+      [
+        "it",
+        336
+      ],
+      [
+        "i",
+        295
+      ],
+      [
+        "not",
+        276
+      ],
+      [
+        "and",
+        233
+      ],
+      [
+        "a",
+        231
+      ],
+      [
+        "on",
+        196
+      ],
+      [
+        "is",
+        139
+      ],
+      [
+        "this",
+        135
+      ],
+      [
+        "of",
+        121
+      ],
+      [
+        "work",
+        111
+      ],
+      [
+        "ublock",
+        106
+      ],
+      [
+        "for",
+        105
+      ],
+      [
+        "that",
+        103
+      ]
+    ]
+  },
+  "language_model": {
+    "context": "works",
+    "next_words": [
+      [
+        "great",
+        86,
+        0.11300919842312747
+      ],
+      [
+        "well",
+        58,
+        0.07621550591327202
+      ],
+      [
+        "on",
+        51,
+        0.06701708278580815
+      ],
+      [
+        "very",
+        35,
+        0.045992115637319315
+      ],
+      [
+        "like",
+        34,
+        0.04467805519053877
+      ],
+      [
+        "as",
+        33,
+        0.04336399474375821
+      ],
+      [
+        "perfectly",
+        33,
+        0.04336399474375821
+      ],
+      [
+        "fine",
+        31,
+        0.040735873850197106
+      ],
+      [
+        "flawlessly",
+        25,
+        0.0328515111695138
+      ],
+      [
+        "and",
+        15,
+        0.01971090670170828
+      ]
+    ],
+    "unigrams": [
+      {
+        "Word": "the",
+        "Count": 7189,
+        "P(word)": 0.037683924705537004
+      },
+      {
+        "Word": "to",
+        "Count": 5839,
+        "P(word)": 0.030607377431580273
+      },
+      {
+        "Word": "i",
+        "Count": 5372,
+        "P(word)": 0.0281594162634782
+      },
+      {
+        "Word": "it",
+        "Count": 5217,
+        "P(word)": 0.027346923798690578
+      },
+      {
+        "Word": "and",
+        "Count": 4920,
+        "P(word)": 0.025790083398420094
+      },
+      {
+        "Word": "a",
+        "Count": 3337,
+        "P(word)": 0.017492176483847127
+      },
+      {
+        "Word": "is",
+        "Count": 2992,
+        "P(word)": 0.01568372551383596
+      },
+      {
+        "Word": "for",
+        "Count": 2672,
+        "P(word)": 0.014006321715564735
+      },
+      {
+        "Word": "on",
+        "Count": 2538,
+        "P(word)": 0.01330390887503866
+      },
+      {
+        "Word": "this",
+        "Count": 2402,
+        "P(word)": 0.012591012260773388
+      }
+    ]
+  },
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "dependencies": {
+    "scikit-learn": "1.6.1",
+    "nltk": "3.9.2",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "joblib": "1.5.3",
+    "scipy": "1.13.1"
+  },
+  "python_version": "3.9.6",
+  "models_sha256": "be2f49b7ba4bec34476200a9b07c483c5dfc6f296355aaa5f7e40501c953fd94",
+  "snapshot_sha256": "d46189dcf672ef17577caed8c95d108a6c44eb1c81d6df4a11809b8f69174b58",
+  "generated_utc": "2026-12-03T13:22:19.748497+00:00"
+}

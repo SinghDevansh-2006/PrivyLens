@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-12-03T15:00:06.059838+00:00",
+  "models_sha256": "a3e39777b6b43a74c398b0dbfc688ffde9c8688297084a945ae45c5d96db50c0",
+  "selected": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned / human=0-control",
+  "preprocessing": "wordnet-repeat-v3",
+  "selection": "Human validation macro F1; ties: negative recall, then lower human weight, then stable order.",
+  "training_changes": {
+    "audited": 40,
+    "binary": 33,
+    "changed": 5,
+    "excluded_ambiguous": 7
+  },
+  "training_annotation_counts": {
+    "Negative": 16,
+    "Positive": 17,
+    "Mixed / neutral": 5,
+    "Unclear": 2
+  },
+  "validation_annotation_counts": {
+    "Negative": 4,
+    "Positive": 13,
+    "Mixed / neutral": 1,
+    "Unclear": 2
+  },
+  "human_validation_binary_count": 17,
+  "train_count": 5991,
+  "candidate_count": 26,
+  "human_annotator": "Project author; one annotator, training clarification recorded; no inter-rater agreement claimed.",
+  "final_test_accessed": false,
+  "baseline_selected": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned"
+}

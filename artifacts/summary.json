@@ -1,0 +1,4432 @@
+{
+  "schema_version": 2,
+  "preprocessing": "wordnet-repeat-v3",
+  "selected": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned",
+  "selection": "Highest validation macro F1, stable loop order breaks exact ties; train-only fitted models.",
+  "raw_count": 19268,
+  "cleaned_count": 11544,
+  "dataset_count": 8275,
+  "train_count": 5998,
+  "validation_count": 2000,
+  "test_count": 277,
+  "retired_test_count": 3270,
+  "class_counts": {
+    "Positive": 5720,
+    "Negative": 2555
+  },
+  "split_class_counts": {
+    "train": {
+      "Positive": 4157,
+      "Negative": 1841
+    },
+    "validation": {
+      "Positive": 1387,
+      "Negative": 613
+    },
+    "test": {
+      "Positive": 176,
+      "Negative": 101
+    }
+  },
+  "test_design": "Prior development split retained by review ID. All previously evaluated test reviews retired. Fresh unseen-extension holdout.",
+  "test_extensions": [
+    "clearurls"
+  ],
+  "validation_results": [
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8815,
+      "validation_macro_f1": 0.8622890065662577
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8785,
+      "validation_macro_f1": 0.8604666786676807
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.876,
+      "validation_macro_f1": 0.8589139101782236
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.876,
+      "validation_macro_f1": 0.8586894586894587
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.877,
+      "validation_macro_f1": 0.8586856617647058
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8755,
+      "validation_macro_f1": 0.8584010406670506
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8765,
+      "validation_macro_f1": 0.8575777433798877
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.878,
+      "validation_macro_f1": 0.8571555692935992
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8745,
+      "validation_macro_f1": 0.8568083493853456
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8705,
+      "validation_macro_f1": 0.8564848484848484
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8735,
+      "validation_macro_f1": 0.8555513527787095
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8725,
+      "validation_macro_f1": 0.8552172465215944
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.871,
+      "validation_macro_f1": 0.8546929120554194
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8735,
+      "validation_macro_f1": 0.8537477148080439
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8695,
+      "validation_macro_f1": 0.85316914155423
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.87,
+      "validation_macro_f1": 0.8530076888285844
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8715,
+      "validation_macro_f1": 0.8529108344906351
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.871,
+      "validation_macro_f1": 0.8528739197923355
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.869,
+      "validation_macro_f1": 0.8519906132672903
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8705,
+      "validation_macro_f1": 0.8517661717240252
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.874,
+      "validation_macro_f1": 0.8504257524118848
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.873,
+      "validation_macro_f1": 0.8498020817194942
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8675,
+      "validation_macro_f1": 0.8497745626384803
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.867,
+      "validation_macro_f1": 0.8496155585707824
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.867,
+      "validation_macro_f1": 0.8496155585707824
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.866,
+      "validation_macro_f1": 0.848716802369953
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.872,
+      "validation_macro_f1": 0.8476190476190476
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.866,
+      "validation_macro_f1": 0.8475359997087255
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8645,
+      "validation_macro_f1": 0.846492625556712
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8459072978303748
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8655,
+      "validation_macro_f1": 0.8455371874963215
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.862,
+      "validation_macro_f1": 0.8454770113462423
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.861,
+      "validation_macro_f1": 0.8453624304130937
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8615,
+      "validation_macro_f1": 0.8451994649601724
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8695,
+      "validation_macro_f1": 0.8447167553298296
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8695,
+      "validation_macro_f1": 0.8447167553298296
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8695,
+      "validation_macro_f1": 0.8447167553298296
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.86,
+      "validation_macro_f1": 0.844139477355136
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8595,
+      "validation_macro_f1": 0.8438590052373913
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8605,
+      "validation_macro_f1": 0.8436252487493523
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8434526687841143
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.857,
+      "validation_macro_f1": 0.8422267433393207
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.861,
+      "validation_macro_f1": 0.8422202673174608
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8422159887798036
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8422159887798036
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.865,
+      "validation_macro_f1": 0.8422159887798036
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.863,
+      "validation_macro_f1": 0.8420756561353031
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8635,
+      "validation_macro_f1": 0.842051867736664
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8635,
+      "validation_macro_f1": 0.842051867736664
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8635,
+      "validation_macro_f1": 0.842051867736664
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8418853374275944
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.861,
+      "validation_macro_f1": 0.8418470444739765
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.864,
+      "validation_macro_f1": 0.8413283616219975
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8585,
+      "validation_macro_f1": 0.8410304819837823
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.859,
+      "validation_macro_f1": 0.8408139487624131
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.857,
+      "validation_macro_f1": 0.8389231505730619
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.867,
+      "validation_macro_f1": 0.838513841670714
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8361728162118862
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8360470375395748
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8555,
+      "validation_macro_f1": 0.8348642672844686
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8655,
+      "validation_macro_f1": 0.8345518985784687
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8535,
+      "validation_macro_f1": 0.8337720220158462
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8535,
+      "validation_macro_f1": 0.8337720220158462
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=2 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8535,
+      "validation_macro_f1": 0.8337720220158462
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.854,
+      "validation_macro_f1": 0.8322610294117647
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.854,
+      "validation_macro_f1": 0.8322610294117647
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.854,
+      "validation_macro_f1": 0.8322610294117647
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8505,
+      "validation_macro_f1": 0.8319174202977985
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8505,
+      "validation_macro_f1": 0.8319174202977985
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8505,
+      "validation_macro_f1": 0.8319174202977985
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8425,
+      "validation_macro_f1": 0.8308441013592884
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8425,
+      "validation_macro_f1": 0.8308441013592884
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.851,
+      "validation_macro_f1": 0.8301994301994302
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8415,
+      "validation_macro_f1": 0.8294800027648983
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8415,
+      "validation_macro_f1": 0.8294800027648983
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8475,
+      "validation_macro_f1": 0.8294278366500298
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8475,
+      "validation_macro_f1": 0.8294278366500298
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8475,
+      "validation_macro_f1": 0.8294278366500298
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8555,
+      "validation_macro_f1": 0.8293430208233992
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.843,
+      "validation_macro_f1": 0.8293313157468494
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.843,
+      "validation_macro_f1": 0.8293313157468494
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8435,
+      "validation_macro_f1": 0.8292915517588832
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8435,
+      "validation_macro_f1": 0.8292915517588832
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.842,
+      "validation_macro_f1": 0.8279249491398426
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.842,
+      "validation_macro_f1": 0.8279249491398426
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8415,
+      "validation_macro_f1": 0.8278591735991361
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8415,
+      "validation_macro_f1": 0.8278591735991361
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8385,
+      "validation_macro_f1": 0.8271262468118039
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8385,
+      "validation_macro_f1": 0.8271262468118039
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8565,
+      "validation_macro_f1": 0.8269035855987401
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.84,
+      "validation_macro_f1": 0.8265988668235946
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.84,
+      "validation_macro_f1": 0.8265988668235946
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.844,
+      "validation_macro_f1": 0.8264499219024648
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.844,
+      "validation_macro_f1": 0.8264499219024648
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.844,
+      "validation_macro_f1": 0.8264499219024648
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8385,
+      "validation_macro_f1": 0.8257500905640976
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8385,
+      "validation_macro_f1": 0.8257500905640976
+    },
+    {
+      "candidate": "BoW / unigram+bigram / original / alpha=2 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8595,
+      "validation_macro_f1": 0.8247101869893164
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.836,
+      "validation_macro_f1": 0.8240114864698099
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.836,
+      "validation_macro_f1": 0.8240114864698099
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8237693042887848
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8237693042887848
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.844,
+      "validation_macro_f1": 0.8233367609021602
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8230259522126642
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8230259522126642
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8229177077946628
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8229177077946628
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8222949927631168
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8222949927631168
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.855,
+      "validation_macro_f1": 0.8222949927631168
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.85,
+      "validation_macro_f1": 0.8222696169910246
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.85,
+      "validation_macro_f1": 0.8222696169910246
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.85,
+      "validation_macro_f1": 0.8222696169910246
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8355,
+      "validation_macro_f1": 0.8222001728819596
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8355,
+      "validation_macro_f1": 0.8222001728819596
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8345,
+      "validation_macro_f1": 0.8214343033334871
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8345,
+      "validation_macro_f1": 0.8214343033334871
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.834,
+      "validation_macro_f1": 0.820842493570296
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.834,
+      "validation_macro_f1": 0.820842493570296
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.832,
+      "validation_macro_f1": 0.8205110946579615
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.832,
+      "validation_macro_f1": 0.8205110946579615
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.834,
+      "validation_macro_f1": 0.8198784722222223
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.834,
+      "validation_macro_f1": 0.8198784722222223
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8325,
+      "validation_macro_f1": 0.8190644009208812
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8325,
+      "validation_macro_f1": 0.8190644009208812
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8305,
+      "validation_macro_f1": 0.8188595041719755
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8305,
+      "validation_macro_f1": 0.8188595041719755
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.842,
+      "validation_macro_f1": 0.8181726117317794
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8172151893056308
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8172151893056308
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.837,
+      "validation_macro_f1": 0.8172151893056308
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.827,
+      "validation_macro_f1": 0.8155648353569673
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.827,
+      "validation_macro_f1": 0.8155648353569673
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8145854501494442
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8145854501494442
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.828,
+      "validation_macro_f1": 0.8144752453888469
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.828,
+      "validation_macro_f1": 0.8144752453888469
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8325,
+      "validation_macro_f1": 0.8135901671317174
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8325,
+      "validation_macro_f1": 0.8135901671317174
+    },
+    {
+      "candidate": "BoW / unigram / original / alpha=0.1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8325,
+      "validation_macro_f1": 0.8135901671317174
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.828,
+      "validation_macro_f1": 0.8120873706325336
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.828,
+      "validation_macro_f1": 0.8120873706325336
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.828,
+      "validation_macro_f1": 0.8120873706325336
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8355,
+      "validation_macro_f1": 0.8118558816053096
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.5 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.825,
+      "validation_macro_f1": 0.8099971879583818
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.822,
+      "validation_macro_f1": 0.8095164714745565
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.822,
+      "validation_macro_f1": 0.8095164714745565
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8185,
+      "validation_macro_f1": 0.8083157688795106
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8185,
+      "validation_macro_f1": 0.8083157688795106
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.806812086440259
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.82,
+      "validation_macro_f1": 0.8067334080630821
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.82,
+      "validation_macro_f1": 0.8067334080630821
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.827,
+      "validation_macro_f1": 0.8057138108281421
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.827,
+      "validation_macro_f1": 0.8057138108281421
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.827,
+      "validation_macro_f1": 0.8057138108281421
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=0.1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.821,
+      "validation_macro_f1": 0.8055353969033413
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.8052358269528646
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.8052358269528646
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.8052358269528646
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.8033600779701402
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.815,
+      "validation_macro_f1": 0.8027716447458899
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8405,
+      "validation_macro_f1": 0.8023151437444672
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.824,
+      "validation_macro_f1": 0.8019008513761137
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.824,
+      "validation_macro_f1": 0.8019008513761137
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.824,
+      "validation_macro_f1": 0.8019008513761137
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.811,
+      "validation_macro_f1": 0.8014787209347516
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.5 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.811,
+      "validation_macro_f1": 0.8014787209347516
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.81,
+      "validation_macro_f1": 0.7975484178941625
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.81,
+      "validation_macro_f1": 0.7975484178941625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8125,
+      "validation_macro_f1": 0.7968566959418739
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7961194027503964
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7961194027503964
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.816,
+      "validation_macro_f1": 0.7951547416667502
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.816,
+      "validation_macro_f1": 0.7951547416667502
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.816,
+      "validation_macro_f1": 0.7951547416667502
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.7946850667954424
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.7946850667954424
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.841,
+      "validation_macro_f1": 0.7944206541302055
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=10000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=10000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "BoW / unigram / balanced / alpha=2 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8055,
+      "validation_macro_f1": 0.7937691237387908
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.804,
+      "validation_macro_f1": 0.793450265774709
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.814,
+      "validation_macro_f1": 0.7924839007671401
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.814,
+      "validation_macro_f1": 0.7924839007671401
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.814,
+      "validation_macro_f1": 0.7924839007671401
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.7921136294439606
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.7921136294439606
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8165,
+      "validation_macro_f1": 0.7921136294439606
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8365,
+      "validation_macro_f1": 0.7917642440102768
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7985,
+      "validation_macro_f1": 0.7896154059991976
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.7985,
+      "validation_macro_f1": 0.7896154059991976
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8035,
+      "validation_macro_f1": 0.7872335242005625
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7965,
+      "validation_macro_f1": 0.7847648979576727
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=0.1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.7965,
+      "validation_macro_f1": 0.7847648979576727
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.808,
+      "validation_macro_f1": 0.7843760212659149
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.808,
+      "validation_macro_f1": 0.7843760212659149
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.1,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.808,
+      "validation_macro_f1": 0.7843760212659149
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.5 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.5,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.798,
+      "validation_macro_f1": 0.7824942312517027
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8355,
+      "validation_macro_f1": 0.7805202736892174
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7885,
+      "validation_macro_f1": 0.7802729238843071
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 1.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.7885,
+      "validation_macro_f1": 0.7802729238843071
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=2 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.787,
+      "validation_macro_f1": 0.7777508806490927
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7835,
+      "validation_macro_f1": 0.7753472972541784
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.7835,
+      "validation_macro_f1": 0.7753472972541784
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.7639408560876526
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.7639408560876526
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=0.5 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8245,
+      "validation_macro_f1": 0.7639408560876526
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=10000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 10000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=30000 / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": 30000,
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=all / norm=none / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "learned",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram / balanced / alpha=0.1 / vocabulary=all / norm=none / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "balanced",
+      "alpha": 0.1,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "none",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.779,
+      "validation_macro_f1": 0.7636300435840531
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7675,
+      "validation_macro_f1": 0.7602840093195391
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.7675,
+      "validation_macro_f1": 0.7602840093195391
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=10000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.81,
+      "validation_macro_f1": 0.7518753003614785
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.81,
+      "validation_macro_f1": 0.7518753003614785
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.81,
+      "validation_macro_f1": 0.7518753003614785
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=counts / prior=learned",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "learned",
+      "validation_accuracy": 0.756,
+      "validation_macro_f1": 0.7497528296391107
+    },
+    {
+      "candidate": "BoW / unigram+bigram / balanced / alpha=2 / vocabulary=all / norm=counts / prior=uniform",
+      "representation": "BoW",
+      "ngram_max": 2,
+      "sampling": "balanced",
+      "alpha": 2.0,
+      "fit_count": 3682,
+      "max_features": "all",
+      "normalization": "counts",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.756,
+      "validation_macro_f1": 0.7497528296391107
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8045,
+      "validation_macro_f1": 0.7366803882449007
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.8025,
+      "validation_macro_f1": 0.7283332903480945
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.8015,
+      "validation_macro_f1": 0.7138275706591806
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7875,
+      "validation_macro_f1": 0.6817183911725906
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7875,
+      "validation_macro_f1": 0.6817183911725906
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7875,
+      "validation_macro_f1": 0.6817183911725906
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.786,
+      "validation_macro_f1": 0.6797481084187338
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 0.5,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7855,
+      "validation_macro_f1": 0.6787227995600974
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=all / norm=l2 / prior=uniform",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "uniform",
+      "validation_accuracy": 0.768,
+      "validation_macro_f1": 0.6557654100620365
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=10000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 10000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.737,
+      "validation_macro_f1": 0.5525963023700489
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.737,
+      "validation_macro_f1": 0.5525963023700489
+    },
+    {
+      "candidate": "TF-IDF / unigram / original / alpha=2 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 1,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.737,
+      "validation_macro_f1": 0.5525963023700489
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=1 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 1.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.736,
+      "validation_macro_f1": 0.5508951476262087
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": 30000,
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7305,
+      "validation_macro_f1": 0.5349019821027867
+    },
+    {
+      "candidate": "TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=all / norm=l2 / prior=learned",
+      "representation": "TF-IDF",
+      "ngram_max": 2,
+      "sampling": "original",
+      "alpha": 2.0,
+      "fit_count": 5998,
+      "max_features": "all",
+      "normalization": "l2",
+      "class_prior": "learned",
+      "validation_accuracy": 0.7095,
+      "validation_macro_f1": 0.46702112972256205
+    }
+  ],
+  "metrics": {
+    "BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned": {
+      "accuracy": 0.7833935018050542,
+      "macro_f1": 0.7596876807403123,
+      "report": {
+        "Negative": {
+          "precision": 0.7303370786516854,
+          "recall": 0.6435643564356436,
+          "f1-score": 0.6842105263157895,
+          "support": 101.0
+        },
+        "Positive": {
+          "precision": 0.8085106382978723,
+          "recall": 0.8636363636363636,
+          "f1-score": 0.8351648351648352,
+          "support": 176.0
+        },
+        "accuracy": 0.7833935018050542,
+        "macro avg": {
+          "precision": 0.7694238584747788,
+          "recall": 0.7536003600360036,
+          "f1-score": 0.7596876807403123,
+          "support": 277.0
+        },
+        "weighted avg": {
+          "precision": 0.7800069216037753,
+          "recall": 0.7833935018050542,
+          "f1-score": 0.7801237333823312,
+          "support": 277.0
+        }
+      },
+      "confusion": [
+        [
+          65,
+          36
+        ],
+        [
+          24,
+          152
+        ]
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "Extension": "adblock-plus",
+      "Negative": 656,
+      "Positive": 771,
+      "Total": 1427,
+      "Positive share (%)": 54.0
+    },
+    {
+      "Extension": "adguard-adblocker",
+      "Negative": 148,
+      "Positive": 620,
+      "Total": 768,
+      "Positive share (%)": 80.7
+    },
+    {
+      "Extension": "bitwarden-password-manager",
+      "Negative": 525,
+      "Positive": 1715,
+      "Total": 2240,
+      "Positive share (%)": 76.6
+    },
+    {
+      "Extension": "clearurls",
+      "Negative": 101,
+      "Positive": 176,
+      "Total": 277,
+      "Positive share (%)": 63.5
+    },
+    {
+      "Extension": "ghostery",
+      "Negative": 224,
+      "Positive": 895,
+      "Total": 1119,
+      "Positive share (%)": 80.0
+    },
+    {
+      "Extension": "lastpass-password-manager",
+      "Negative": 1668,
+      "Positive": 736,
+      "Total": 2404,
+      "Positive share (%)": 30.6
+    },
+    {
+      "Extension": "ublock-origin",
+      "Negative": 235,
+      "Positive": 3074,
+      "Total": 3309,
+      "Positive share (%)": 92.9
+    }
+  ],
+  "terms": {
+    "adblock-plus": [
+      [
+        "ad",
+        471
+      ],
+      [
+        "s",
+        211
+      ],
+      [
+        "adblock",
+        200
+      ],
+      [
+        "block",
+        190
+      ],
+      [
+        "work",
+        147
+      ],
+      [
+        "firefox",
+        136
+      ],
+      [
+        "doe",
+        126
+      ],
+      [
+        "abp",
+        125
+      ],
+      [
+        "add",
+        117
+      ],
+      [
+        "wa",
+        115
+      ],
+      [
+        "plus",
+        115
+      ],
+      [
+        "version",
+        114
+      ],
+      [
+        "youtube",
+        113
+      ],
+      [
+        "time",
+        113
+      ],
+      [
+        "just",
+        103
+      ]
+    ],
+    "adguard-adblocker": [
+      [
+        "ad",
+        64
+      ],
+      [
+        "block",
+        47
+      ],
+      [
+        "doe",
+        37
+      ],
+      [
+        "adguard",
+        34
+      ],
+      [
+        "wa",
+        33
+      ],
+      [
+        "firefox",
+        31
+      ],
+      [
+        "work",
+        30
+      ],
+      [
+        "time",
+        27
+      ],
+      [
+        "site",
+        25
+      ],
+      [
+        "filter",
+        24
+      ],
+      [
+        "s",
+        24
+      ],
+      [
+        "setting",
+        22
+      ],
+      [
+        "version",
+        21
+      ],
+      [
+        "youtube",
+        21
+      ],
+      [
+        "blocking",
+        20
+      ]
+    ],
+    "bitwarden-password-manager": [
+      [
+        "password",
+        268
+      ],
+      [
+        "extension",
+        213
+      ],
+      [
+        "bitwarden",
+        190
+      ],
+      [
+        "new",
+        156
+      ],
+      [
+        "firefox",
+        141
+      ],
+      [
+        "s",
+        137
+      ],
+      [
+        "update",
+        135
+      ],
+      [
+        "ui",
+        134
+      ],
+      [
+        "doe",
+        130
+      ],
+      [
+        "work",
+        130
+      ],
+      [
+        "just",
+        128
+      ],
+      [
+        "wa",
+        118
+      ],
+      [
+        "version",
+        117
+      ],
+      [
+        "use",
+        114
+      ],
+      [
+        "click",
+        107
+      ]
+    ],
+    "clearurls": [
+      [
+        "google",
+        45
+      ],
+      [
+        "url",
+        45
+      ],
+      [
+        "break",
+        41
+      ],
+      [
+        "s",
+        36
+      ],
+      [
+        "website",
+        32
+      ],
+      [
+        "extension",
+        32
+      ],
+      [
+        "doe",
+        30
+      ],
+      [
+        "wa",
+        24
+      ],
+      [
+        "add",
+        24
+      ],
+      [
+        "work",
+        22
+      ],
+      [
+        "search",
+        22
+      ],
+      [
+        "addon",
+        19
+      ],
+      [
+        "site",
+        17
+      ],
+      [
+        "like",
+        17
+      ],
+      [
+        "link",
+        16
+      ]
+    ],
+    "ghostery": [
+      [
+        "ad",
+        114
+      ],
+      [
+        "ghostery",
+        103
+      ],
+      [
+        "s",
+        65
+      ],
+      [
+        "work",
+        47
+      ],
+      [
+        "wa",
+        43
+      ],
+      [
+        "firefox",
+        43
+      ],
+      [
+        "doe",
+        41
+      ],
+      [
+        "extension",
+        40
+      ],
+      [
+        "block",
+        39
+      ],
+      [
+        "data",
+        36
+      ],
+      [
+        "add",
+        35
+      ],
+      [
+        "just",
+        35
+      ],
+      [
+        "use",
+        32
+      ],
+      [
+        "youtube",
+        30
+      ],
+      [
+        "site",
+        30
+      ]
+    ],
+    "lastpass-password-manager": [
+      [
+        "lastpass",
+        975
+      ],
+      [
+        "password",
+        950
+      ],
+      [
+        "firefox",
+        799
+      ],
+      [
+        "work",
+        578
+      ],
+      [
+        "extension",
+        461
+      ],
+      [
+        "doe",
+        455
+      ],
+      [
+        "use",
+        368
+      ],
+      [
+        "time",
+        368
+      ],
+      [
+        "s",
+        355
+      ],
+      [
+        "ha",
+        311
+      ],
+      [
+        "update",
+        301
+      ],
+      [
+        "login",
+        289
+      ],
+      [
+        "year",
+        257
+      ],
+      [
+        "version",
+        257
+      ],
+      [
+        "wa",
+        256
+      ]
+    ],
+    "ublock-origin": [
+      [
+        "work",
+        111
+      ],
+      [
+        "ublock",
+        106
+      ],
+      [
+        "site",
+        84
+      ],
+      [
+        "block",
+        83
+      ],
+      [
+        "ad",
+        80
+      ],
+      [
+        "firefox",
+        78
+      ],
+      [
+        "doe",
+        74
+      ],
+      [
+        "s",
+        66
+      ],
+      [
+        "page",
+        63
+      ],
+      [
+        "add",
+        54
+      ],
+      [
+        "extension",
+        54
+      ],
+      [
+        "website",
+        51
+      ],
+      [
+        "wa",
+        50
+      ],
+      [
+        "update",
+        48
+      ],
+      [
+        "time",
+        47
+      ]
+    ]
+  },
+  "language_model": {
+    "context": "works",
+    "next_words": [
+      [
+        "great",
+        86,
+        0.11300919842312747
+      ],
+      [
+        "well",
+        58,
+        0.07621550591327202
+      ],
+      [
+        "on",
+        51,
+        0.06701708278580815
+      ],
+      [
+        "very",
+        35,
+        0.045992115637319315
+      ],
+      [
+        "like",
+        34,
+        0.04467805519053877
+      ],
+      [
+        "perfectly",
+        33,
+        0.04336399474375821
+      ],
+      [
+        "as",
+        33,
+        0.04336399474375821
+      ],
+      [
+        "fine",
+        31,
+        0.040735873850197106
+      ],
+      [
+        "flawlessly",
+        25,
+        0.0328515111695138
+      ],
+      [
+        "and",
+        15,
+        0.01971090670170828
+      ]
+    ],
+    "unigrams": [
+      {
+        "Word": "the",
+        "Count": 7189,
+        "P(word)": 0.037687085528557575
+      },
+      {
+        "Word": "to",
+        "Count": 5839,
+        "P(word)": 0.030609944693454957
+      },
+      {
+        "Word": "i",
+        "Count": 5372,
+        "P(word)": 0.0281617781971639
+      },
+      {
+        "Word": "it",
+        "Count": 5216,
+        "P(word)": 0.02734397525621871
+      },
+      {
+        "Word": "and",
+        "Count": 4919,
+        "P(word)": 0.025787004272496132
+      },
+      {
+        "Word": "a",
+        "Count": 3337,
+        "P(word)": 0.01749364367906477
+      },
+      {
+        "Word": "is",
+        "Count": 2992,
+        "P(word)": 0.01568504102120521
+      },
+      {
+        "Word": "for",
+        "Count": 2672,
+        "P(word)": 0.014007496526958664
+      },
+      {
+        "Word": "on",
+        "Count": 2537,
+        "P(word)": 0.013299782443448403
+      },
+      {
+        "Word": "this",
+        "Count": 2402,
+        "P(word)": 0.01259206835993814
+      }
+    ]
+  },
+  "sklearn_version": "1.6.1",
+  "dependencies": {
+    "scikit-learn": "1.6.1",
+    "nltk": "3.9.2",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "joblib": "1.5.3",
+    "scipy": "1.13.1"
+  },
+  "python_version": "3.9.6",
+  "generated_utc": "2026-12-03T14:07:39.688283+00:00",
+  "models_sha256": "ebdf7813150f87ebddd6314a5c8494e79ebd511ef93a22133a5c0e3aceb74203",
+  "snapshot_sha256": "d46189dcf672ef17577caed8c95d108a6c44eb1c81d6df4a11809b8f69174b58",
+  "serving_note": "Best BoW and TF-IDF validation candidates are selectable; final test applies only to overall winner."
+}

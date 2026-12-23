@@ -1,0 +1,27 @@
+candidate,representation,ngram_max,sampling,alpha,fit_count,max_features,normalization,class_prior,validation_accuracy,validation_macro_f1,human_weight,human_corrected,negative_recall
+BoW / unigram+bigram / original / alpha=0.5 / vocabulary=all / norm=counts / prior=learned / human=0-control,BoW,2,original,0.5,5998,all,counts,learned,0.9411764705882353,0.91005291005291,0.0,False,0.75
+BoW / unigram+bigram / original / human_weight=1,BoW,2,original,0.5,5991,all,counts,learned,0.9411764705882353,0.91005291005291,1.0,True,0.75
+BoW / unigram+bigram / balanced / human_weight=1,BoW,2,balanced,0.5,3688,all,counts,learned,0.9411764705882353,0.91005291005291,1.0,True,0.75
+TF-IDF / unigram+bigram / original / human_weight=1,TF-IDF,2,original,2.0,5991,30000,none,learned,0.9411764705882353,0.91005291005291,1.0,True,0.75
+TF-IDF / unigram+bigram / balanced / human_weight=1,TF-IDF,2,balanced,2.0,3688,30000,none,learned,0.9411764705882353,0.91005291005291,1.0,True,0.75
+BoW / unigram+bigram / original / human_weight=2,BoW,2,original,0.5,5991,all,counts,learned,0.9411764705882353,0.91005291005291,2.0,True,0.75
+TF-IDF / unigram+bigram / original / human_weight=2,TF-IDF,2,original,2.0,5991,30000,none,learned,0.9411764705882353,0.91005291005291,2.0,True,0.75
+TF-IDF / unigram+bigram / balanced / human_weight=2,TF-IDF,2,balanced,2.0,3688,30000,none,learned,0.9411764705882353,0.91005291005291,2.0,True,0.75
+BoW / unigram+bigram / original / human_weight=4,BoW,2,original,0.5,5991,all,counts,learned,0.9411764705882353,0.91005291005291,4.0,True,0.75
+TF-IDF / unigram+bigram / original / human_weight=4,TF-IDF,2,original,2.0,5991,30000,none,learned,0.9411764705882353,0.91005291005291,4.0,True,0.75
+TF-IDF / unigram+bigram / balanced / human_weight=4,TF-IDF,2,balanced,2.0,3688,30000,none,learned,0.9411764705882353,0.91005291005291,4.0,True,0.75
+TF-IDF / unigram+bigram / original / alpha=2 / vocabulary=30000 / norm=none / prior=learned / human=0-control,TF-IDF,2,original,2.0,5998,30000,none,learned,0.8823529411764706,0.8365384615384616,0.0,False,0.75
+BoW / unigram+bigram / balanced / human_weight=2,BoW,2,balanced,0.5,3688,all,counts,learned,0.8823529411764706,0.8365384615384616,2.0,True,0.75
+BoW / unigram+bigram / balanced / human_weight=4,BoW,2,balanced,0.5,3688,all,counts,learned,0.8823529411764706,0.8365384615384616,4.0,True,0.75
+BoW / unigram / original / human_weight=1,BoW,1,original,0.5,5991,all,counts,learned,0.8823529411764706,0.7976190476190477,1.0,True,0.5
+BoW / unigram / balanced / human_weight=1,BoW,1,balanced,0.5,3688,all,counts,learned,0.8823529411764706,0.7976190476190477,1.0,True,0.5
+TF-IDF / unigram / original / human_weight=1,TF-IDF,1,original,2.0,5991,30000,none,learned,0.8823529411764706,0.7976190476190477,1.0,True,0.5
+TF-IDF / unigram / balanced / human_weight=1,TF-IDF,1,balanced,2.0,3688,30000,none,learned,0.8823529411764706,0.7976190476190477,1.0,True,0.5
+BoW / unigram / original / human_weight=2,BoW,1,original,0.5,5991,all,counts,learned,0.8823529411764706,0.7976190476190477,2.0,True,0.5
+BoW / unigram / balanced / human_weight=2,BoW,1,balanced,0.5,3688,all,counts,learned,0.8823529411764706,0.7976190476190477,2.0,True,0.5
+TF-IDF / unigram / original / human_weight=2,TF-IDF,1,original,2.0,5991,30000,none,learned,0.8823529411764706,0.7976190476190477,2.0,True,0.5
+TF-IDF / unigram / balanced / human_weight=2,TF-IDF,1,balanced,2.0,3688,30000,none,learned,0.8823529411764706,0.7976190476190477,2.0,True,0.5
+BoW / unigram / original / human_weight=4,BoW,1,original,0.5,5991,all,counts,learned,0.8823529411764706,0.7976190476190477,4.0,True,0.5
+BoW / unigram / balanced / human_weight=4,BoW,1,balanced,0.5,3688,all,counts,learned,0.8823529411764706,0.7976190476190477,4.0,True,0.5
+TF-IDF / unigram / original / human_weight=4,TF-IDF,1,original,2.0,5991,30000,none,learned,0.8823529411764706,0.7976190476190477,4.0,True,0.5
+TF-IDF / unigram / balanced / human_weight=4,TF-IDF,1,balanced,2.0,3688,30000,none,learned,0.8823529411764706,0.7976190476190477,4.0,True,0.5

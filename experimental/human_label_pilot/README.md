@@ -1,0 +1,1 @@
+Staged single-annotator pilot. Do not extract these files into artifacts/. The current BoW control won the validation tie; corrected TF-IDF remains experimental. A fresh human test is pending. See ../../HUMAN_LABEL_PILOT.md.
