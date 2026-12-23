@@ -83,3 +83,7 @@ See FINAL_REVIEW.md for the full requirements audit and remaining gaps. Presenta
 ## HTML collection extension
 
 A robots-aware bounded HTML crawler was implemented and tested separately from the API collector. A live attempt on the uBlock Origin review page was stopped by Mozilla’s Client Challenge; it produced no HTML-derived reviews or training changes. See HTML_COLLECTION.md. The serving UI/model remain unchanged.
+
+## Live deployment update
+
+The app is now live at https://privylens.streamlit.app/ on Streamlit Community Cloud, using main/app.py and Python 3.12. Cloud smoke checks passed for core predictions, model selection and evaluation display. UI source and serving artifacts are unchanged. Earlier statements that cloud deployment was not performed describe the historical state. See DEPLOYMENT.md for the current status.

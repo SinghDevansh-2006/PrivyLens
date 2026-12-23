@@ -72,3 +72,7 @@ Desktop Light/Dark views, extension chart, evaluation and word probability table
 ## Subsequent HTML crawler addition
 
 Traditional HTML crawling is now implemented as an optional separate collection module and notebook stage. The live attempt was blocked by a Client Challenge; successful live HTML review extraction remains pending. Existing API collection is still the only source of the delivered model training data. See HTML_COLLECTION.md.
+
+## Live deployment update
+
+The app is now live at https://privylens.streamlit.app/ on Streamlit Community Cloud, using main/app.py and Python 3.12. Cloud smoke checks passed for core predictions, model selection and evaluation display. UI source and serving artifacts are unchanged. Earlier statements that cloud deployment was not performed describe the historical state. See DEPLOYMENT.md for the current status.

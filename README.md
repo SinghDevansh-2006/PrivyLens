@@ -1,5 +1,7 @@
 # PrivyLens
 
+**[Open the live app](https://privylens.streamlit.app/)** · [Download the project](https://github.com/SinghDevansh-2006/PrivyLens/releases/latest)
+
 Classical NLP sentiment analysis for Mozilla Firefox privacy-extension reviews. PrivyLens collects live review data, compares Bag of Words and TF-IDF models, and presents predictions and evaluation in a Streamlit app.
 
 The project addresses a practical question: how can extension developers inspect a large volume of feedback and compare positive and negative review patterns? It predicts overall sentiment and shows descriptive word frequencies; it does not assess an extension's security or generate verified product recommendations.
@@ -84,7 +86,11 @@ The local suite passed **17 checks**, covering preprocessing compatibility, spli
 
 ## Deployment
 
-**Repository first, live demo second.** Uploading to GitHub makes the code and notebook available, but does not host the Streamlit application. To provide a clickable demo, deploy this repository on Streamlit Community Cloud using `app.py`, Python 3.12, the pinned requirements, trusted artifacts and bundled WordNet. Cloud operation still needs its own smoke check. No live deployment is claimed here.
+**Live demo: https://privylens.streamlit.app/**
+
+The app is deployed on Streamlit Community Cloud from this repository, branch `main`, entry point `app.py`, using Python 3.12 and the pinned dependencies. The existing UI, preprocessing and fitted artifacts are unchanged. Cloud smoke checks confirmed positive/negative prediction, the selectable TF-IDF model, Light/Dark controls and the separate final-test report. These are deployment checks, not a new model evaluation. Community Cloud may put an inactive app to sleep; a cold start can take longer.
+
+The repository contains the code and notebook; the Streamlit address serves the interactive application. Updates to the connected branch can rebuild the live app.
 
 Hugging Face Spaces is another option through Docker; the supplied Dockerfile has not been built in this session. Flask/FastAPI with a custom frontend provides more control but requires additional implementation and hosting.
 

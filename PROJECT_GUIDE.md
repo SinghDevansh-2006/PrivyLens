@@ -127,3 +127,7 @@ See FINAL_REVIEW.md for the requirements audit, final presentation adjustments, 
 ## HTML collection extension
 
 The optional crawl_html.py module adds traditional HTML page/link crawling alongside the existing API collection. See HTML_COLLECTION.md for operation and measured status. The live HTML attempt stopped on a Client Challenge and extracted no review rows; do not describe it as successfully performed. The original API corpus, training and UI are unchanged. The current notebook includes the optional crawl step and complete-project export includes its source.
+
+## Live deployment update
+
+The app is now live at https://privylens.streamlit.app/ on Streamlit Community Cloud, using main/app.py and Python 3.12. Cloud smoke checks passed for core predictions, model selection and evaluation display. UI source and serving artifacts are unchanged. Earlier statements that cloud deployment was not performed describe the historical state. See DEPLOYMENT.md for the current status.
